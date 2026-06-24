@@ -1,0 +1,6 @@
+{
+  "name": "Turant",
+  "description": "Hyper-local quick-commerce app optimized for rural India, providing 4km radius deliveries of grocery, medicine, and fresh farm products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
